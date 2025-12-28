@@ -1,0 +1,9 @@
+{
+  "name": "GRA Omni-Showcase",
+  "description": "A comprehensive demonstration of Gemini 2.5 and 3.0 capabilities, including Live API, Veo Video Generation, Grounding, and Multimodal processing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
